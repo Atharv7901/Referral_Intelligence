@@ -1,0 +1,23 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Go
+/backend/bin/
+/backend/storage/resumes/*
+!/backend/storage/resumes/.gitkeep
+
+# Node
+/frontend/node_modules/
+/frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
